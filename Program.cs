@@ -1,12 +1,20 @@
 using System;
 
-class Movie
+class Program
 {
-    public string title;
-    public int duration;
-
-    public void Display()
+    static void Main(string[] args)
     {
-        Console.WriteLine(title + " - " + duration + " min");
+        Movie m = new Movie();
+        m.title = "Inception";
+        m.duration = 148;
+
+        m.Display();
+
+        Director d = new Director();
+
+        d.firstName = "Christopher";
+        d.lastName = "Nolan";
+
+        Console.WriteLine(d.firstName + " " + d.lastName);
     }
 }

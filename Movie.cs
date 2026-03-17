@@ -1,12 +1,11 @@
-using System;
-
 class Movie
 {
-    private string title;
-    private int duration;
+    public string title;
+    public int duration;
 
     public void Display()
     {
-        Console.WriteLine(title + " - " + duration + " min");
+        Console.WriteLine("Titre: " + title);
+        Console.WriteLine("Durée: " + duration + " min");
     }
 }
